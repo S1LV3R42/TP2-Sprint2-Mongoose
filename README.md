@@ -3,7 +3,7 @@
 
 Este proyecto consiste en el desarrollo de una aplicación básica en Node.js que utiliza la librería Mongoose para interactuar con una base de datos NoSQL en MongoDB Atlas. El objetivo es gestionar una colección de superhéroes mediante operaciones fundamentales de base de datos.
 
-🚀 Características
+Características
 El script implementa las siguientes funcionalidades requeridas por el práctico:
 
 Conexión a la base de datos: Configuración de enlace con MongoDB Atlas mediante Mongoose.
